@@ -52,10 +52,21 @@ jobs:
 
           # Create 7z payload
           $payload = Join-Path $stage 'BioSec-LAN-Windows.7z'
-          & "C:\Program Files\7-Zip\7z.exe" a -t7z -mx=9 $payload (Join-Path $package '*')
+          & "7z.exe" a -t7z -mx=9 $payload (Join-Path $package '*')
+
+          # Find SFX module (try common locations/names)
+          $sfxCandidates = @(
+            "C:\Program Files\7-Zip\7z.sfx"
+            "C:\Program Files\7-Zip\7zCon.sfx"
+            "C:\Program Files\7-Zip\7zS.sfx"
+            "${env:ProgramFiles}\7-Zip\7z.sfx"
+            "${env:ProgramFiles}\7-Zip\7zCon.sfx"
+            "${env:ProgramFiles}\7-Zip\7zS.sfx"
+          )
+          $sfxModule = $sfxCandidates | Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (-not $sfxModule) { throw "7-Zip SFX module not found. Checked: $($sfxCandidates -join ', ')" }
 
           # Combine SFX module + config + payload
-          $sfxModule = "C:\Program Files\7-Zip\7zS.sfx"
           $portableExe = Join-Path $env:RUNNER_TEMP 'BioSec-LAN-Portable.exe'
           cmd /c "copy /b `"$sfxModule`" + `"$configPath`" + `"$payload`" `"$portableExe`""
           if (-not (Test-Path -LiteralPath $portableExe)) { throw '7-Zip SFX failed to create BioSec-LAN-Portable.exe.' }
