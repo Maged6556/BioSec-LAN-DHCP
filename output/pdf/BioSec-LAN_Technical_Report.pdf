@@ -1,0 +1,3612 @@
+%PDF-1.4
+% BioSec-LAN vector report
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Length 2137 >>
+stream
+q
+0.040 0.070 0.130 rg
+0.00 0.00 595.28 841.89 re f
+Q
+q
+0.040 0.490 0.450 rg
+42.00 704.89 6.00 65.00 re f
+Q
+BT
+/F2 10.00 Tf
+0.350 0.880 0.780 rg
+1 0 0 1 62.00 750.89 Tm
+(PROGRAMMING FOR CS) Tj
+ET
+BT
+/F2 37.00 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 62.00 671.89 Tm
+(BIOSEC-LAN) Tj
+ET
+BT
+/F1 22.00 Tf
+0.660 0.750 0.860 rg
+1 0 0 1 62.00 636.89 Tm
+(Bio-Inspired DHCP) Tj
+ET
+BT
+/F1 22.00 Tf
+0.660 0.750 0.860 rg
+1 0 0 1 62.00 607.89 Tm
+(Immune System) Tj
+ET
+q
+0.040 0.490 0.450 rg
+62.00 579.89 102.00 4.00 re f
+Q
+BT
+/F1 12.00 Tf
+0.830 0.890 0.960 rg
+1 0 0 1 62.00 546.89 Tm
+(A complete offline simulation of DHCP allocation and a bio-inspired) Tj
+ET
+BT
+/F1 12.00 Tf
+0.830 0.890 0.960 rg
+1 0 0 1 62.00 528.89 Tm
+(defense engine, built with a pure C++17 core and a Qt 6 Widgets) Tj
+ET
+BT
+/F1 12.00 Tf
+0.830 0.890 0.960 rg
+1 0 0 1 62.00 510.89 Tm
+(dashboard.) Tj
+ET
+q
+0.040 0.490 0.450 rg
+0.040 0.490 0.450 RG
+0.80 w
+70.00 423.89 m
+244.00 423.89 l
+248.42 423.89 252.00 427.47 252.00 431.89 c
+252.00 443.89 l
+252.00 448.31 248.42 451.89 244.00 451.89 c
+70.00 451.89 l
+65.58 451.89 62.00 448.31 62.00 443.89 c
+62.00 431.89 l
+62.00 427.47 65.58 423.89 70.00 423.89 c
+B
+Q
+BT
+/F2 9.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 101.92 432.89 Tm
+(TECHNICAL PROJECT REPORT) Tj
+ET
+BT
+/F2 7.40 Tf
+0.360 0.840 0.750 rg
+1 0 0 1 62.00 321.89 Tm
+(PROTOCOL SCOPE) Tj
+ET
+BT
+/F1 10.50 Tf
+0.820 0.880 0.950 rg
+1 0 0 1 62.00 304.89 Tm
+(DHCP on a simulated LAN) Tj
+ET
+BT
+/F2 7.40 Tf
+0.360 0.840 0.750 rg
+1 0 0 1 62.00 271.89 Tm
+(IMPLEMENTATION) Tj
+ET
+BT
+/F1 10.50 Tf
+0.820 0.880 0.950 rg
+1 0 0 1 62.00 254.89 Tm
+(C++17 Standard Library + Qt 6 Widgets) Tj
+ET
+BT
+/F2 7.40 Tf
+0.360 0.840 0.750 rg
+1 0 0 1 62.00 221.89 Tm
+(BUILD) Tj
+ET
+BT
+/F1 10.50 Tf
+0.820 0.880 0.950 rg
+1 0 0 1 62.00 204.89 Tm
+(CMake + matching MinGW toolchain) Tj
+ET
+BT
+/F2 7.40 Tf
+0.360 0.840 0.750 rg
+1 0 0 1 62.00 171.89 Tm
+(REPORT DATE) Tj
+ET
+BT
+/F1 10.50 Tf
+0.820 0.880 0.950 rg
+1 0 0 1 62.00 154.89 Tm
+(December 2026) Tj
+ET
+q
+0.250 0.320 0.420 RG
+0.80 w
+62.00 81.89 m 533.00 81.89 l S
+Q
+BT
+/F1 8.00 Tf
+0.510 0.610 0.720 rg
+1 0 0 1 62.00 61.89 Tm
+(OFFLINE EDUCATIONAL SIMULATOR - NO LIVE NETWORK TRAFFIC) Tj
+ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 21 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Length 5871 >>
+stream
+BT
+/F2 8.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 42.00 813.89 Tm
+(BIOSEC-LAN) Tj
+ET
+BT
+/F2 8.00 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 483.64 813.89 Tm
+(EXECUTIVE SUMMARY) Tj
+ET
+q
+0.820 0.870 0.910 RG
+0.70 w
+42.00 804.89 m 553.00 804.89 l S
+Q
+BT
+/F2 21.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 773.89 Tm
+(Project at a glance) Tj
+ET
+BT
+/F1 11.50 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 44.00 742.89 Tm
+(BioSec-LAN demonstrates how a DHCP service can be modeled as an offline protocol) Tj
+ET
+BT
+/F1 11.50 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 44.00 726.89 Tm
+(state machine and protected by a layered, immune-system-inspired defense engine.) Tj
+ET
+q
+0.940 0.980 0.970 rg
+0.740 0.880 0.840 RG
+0.80 w
+49.00 648.89 m
+546.00 648.89 l
+548.76 648.89 551.00 651.13 551.00 653.89 c
+551.00 700.89 l
+551.00 703.65 548.76 705.89 546.00 705.89 c
+49.00 705.89 l
+46.24 705.89 44.00 703.65 44.00 700.89 c
+44.00 653.89 l
+44.00 651.13 46.24 648.89 49.00 648.89 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+44.00 648.89 4.00 57.00 re f
+Q
+BT
+/F1 9.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 688.89 Tm
+(CORE RESULT: The Qt-free C++17 engine simulates six DHCP message types, manages a ten-address pool,) Tj
+ET
+BT
+/F1 9.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 675.89 Tm
+(and runs seven repeatable defense scenarios. The Qt dashboard presents packets, leases, devices,) Tj
+ET
+BT
+/F1 9.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 662.89 Tm
+(alerts, and pool state.) Tj
+ET
+BT
+/F2 13.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 632.89 Tm
+(Problem and motivation) Tj
+ET
+BT
+/F1 9.10 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 609.89 Tm
+(DHCP automates LAN address configuration. A service can be disrupted by large request bursts or forged client) Tj
+ET
+BT
+/F1 9.10 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 597.39 Tm
+(identity. Demonstrating these conditions on a real LAN requires careful isolation and network privileges.) Tj
+ET
+BT
+/F1 9.10 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 584.89 Tm
+(This project makes them observable in a controlled local simulator.) Tj
+ET
+BT
+/F2 13.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 568.39 Tm
+(Importance) Tj
+ET
+BT
+/F1 8.70 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 545.39 Tm
+(It makes protocol behavior, pool pressure, and defensive trade-offs visible and repeatable without exposing a real) Tj
+ET
+BT
+/F1 8.70 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 533.89 Tm
+(LAN or requiring packet-capture privileges.) Tj
+ET
+BT
+/F2 13.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 519.39 Tm
+(Objectives) Tj
+ET
+q
+0.972 0.982 0.990 rg
+0.820 0.870 0.910 RG
+0.80 w
+49.00 428.39 m
+284.00 428.39 l
+286.76 428.39 289.00 430.63 289.00 433.39 c
+289.00 491.39 l
+289.00 494.15 286.76 496.39 284.00 496.39 c
+49.00 496.39 l
+46.24 496.39 44.00 494.15 44.00 491.39 c
+44.00 433.39 l
+44.00 430.63 46.24 428.39 49.00 428.39 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+44.00 428.39 3.00 68.00 re f
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 56.00 477.39 Tm
+(PROTOCOL MODEL) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 462.39 Tm
+(Represent DISCOVER, OFFER, REQUEST, ACK, NAK, and) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 451.39 Tm
+(RELEASE with C++ packet DTOs.) Tj
+ET
+q
+0.972 0.982 0.990 rg
+0.820 0.870 0.910 RG
+0.80 w
+311.00 428.39 m
+546.00 428.39 l
+548.76 428.39 551.00 430.63 551.00 433.39 c
+551.00 491.39 l
+551.00 494.15 548.76 496.39 546.00 496.39 c
+311.00 496.39 l
+308.24 496.39 306.00 494.15 306.00 491.39 c
+306.00 433.39 l
+306.00 430.63 308.24 428.39 311.00 428.39 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+306.00 428.39 3.00 68.00 re f
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 318.00 477.39 Tm
+(DEFENSE MODEL) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 318.00 462.39 Tm
+(Detect identity mismatch, burst rates, duplicate) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 318.00 451.39 Tm
+(transactions, and anomalies.) Tj
+ET
+q
+0.972 0.982 0.990 rg
+0.820 0.870 0.910 RG
+0.80 w
+49.00 350.39 m
+284.00 350.39 l
+286.76 350.39 289.00 352.63 289.00 355.39 c
+289.00 413.39 l
+289.00 416.15 286.76 418.39 284.00 418.39 c
+49.00 418.39 l
+46.24 418.39 44.00 416.15 44.00 413.39 c
+44.00 355.39 l
+44.00 352.63 46.24 350.39 49.00 350.39 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+44.00 350.39 3.00 68.00 re f
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 56.00 399.39 Tm
+(SEPARATION) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 384.39 Tm
+(Keep protocol and defense logic independent from Qt) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 373.39 Tm
+(and external libraries.) Tj
+ET
+q
+0.972 0.982 0.990 rg
+0.820 0.870 0.910 RG
+0.80 w
+311.00 350.39 m
+546.00 350.39 l
+548.76 350.39 551.00 352.63 551.00 355.39 c
+551.00 413.39 l
+551.00 416.15 548.76 418.39 546.00 418.39 c
+311.00 418.39 l
+308.24 418.39 306.00 416.15 306.00 413.39 c
+306.00 355.39 l
+306.00 352.63 308.24 350.39 311.00 350.39 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+306.00 350.39 3.00 68.00 re f
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 318.00 399.39 Tm
+(DEMONSTRATION) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 318.00 384.39 Tm
+(Show live synthetic events, address leases, and) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 318.00 373.39 Tm
+(scenario outcomes.) Tj
+ET
+BT
+/F2 13.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 336.39 Tm
+(Scope and assumptions) Tj
+ET
+BT
+/F1 9.10 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 313.39 Tm
+(The simulator uses synthetic identities and pool 192.168.10.100-192.168.10.109. It does not open sockets,) Tj
+ET
+BT
+/F1 9.10 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 300.89 Tm
+(capture frames, transmit packets, or inspect a network interface. This is a course model, not a production) Tj
+ET
+BT
+/F1 9.10 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 288.39 Tm
+(DHCP server or a measured security control.) Tj
+ET
+q
+0.820 0.870 0.910 RG
+0.70 w
+42.00 32.00 m 553.28 32.00 l S
+Q
+BT
+/F1 7.30 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 42.00 18.00 Tm
+(PROGRAMMING FOR CS | DHCP IMMUNE SYSTEM | TECHNICAL REPORT) Tj
+ET
+BT
+/F1 7.30 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 534.66 18.00 Tm
+(2 / 9) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 21 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 6880 >>
+stream
+BT
+/F2 8.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 42.00 813.89 Tm
+(BIOSEC-LAN) Tj
+ET
+BT
+/F2 8.00 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 475.48 813.89 Tm
+(PROTOCOL BACKGROUND) Tj
+ET
+q
+0.820 0.870 0.910 RG
+0.70 w
+42.00 804.89 m 553.00 804.89 l S
+Q
+BT
+/F2 21.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 773.89 Tm
+(DHCP model used by the simulator) Tj
+ET
+BT
+/F1 9.40 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 742.89 Tm
+(DHCP uses client/server messages to assign and manage network configuration. The common initial) Tj
+ET
+BT
+/F1 9.40 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 729.89 Tm
+(allocation exchange is often described as DORA: Discover, Offer, Request, Acknowledge. The simulator) Tj
+ET
+BT
+/F1 9.40 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 716.89 Tm
+(models this flow plus NAK and Release, based on DHCPv4 message concepts in RFC 2131 [1].) Tj
+ET
+q
+0.040 0.070 0.130 rg
+44.00 680.89 507.00 23.00 re f
+Q
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 49.00 688.89 Tm
+(MESSAGE) Tj
+ET
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 160.08 688.89 Tm
+(SIMULATED ROLE) Tj
+ET
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 328.13 688.89 Tm
+(ENGINE RESULT) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 653.84 507.00 27.05 re B
+Q
+BT
+/F2 7.50 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 667.89 Tm
+(DISCOVER) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 160.08 667.89 Tm
+(Client asks for an address.) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 328.13 667.89 Tm
+(Offer a free address, reuse an active lease, or NAK if) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 328.13 658.37 Tm
+(exhausted.) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 626.79 507.00 27.05 re B
+Q
+BT
+/F2 7.50 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 640.84 Tm
+(OFFER) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 160.08 640.84 Tm
+(Server proposal represented by synthetic) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 160.08 631.31 Tm
+(result.) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 328.13 640.84 Tm
+(No DHCP options or wire packet are serialized.) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 602.79 507.00 24.00 re B
+Q
+BT
+/F2 7.50 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 613.79 Tm
+(REQUEST) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 160.08 613.79 Tm
+(Client asks to use or renew an address.) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 328.13 613.79 Tm
+(ACK matching active lease; NAK invalid requested IP.) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 575.74 507.00 27.05 re B
+Q
+BT
+/F2 7.50 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 589.79 Tm
+(ACK) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 160.08 589.79 Tm
+(Server confirms address in simplified) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 160.08 580.26 Tm
+(state.) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 328.13 589.79 Tm
+(Logged with assigned address.) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 548.69 507.00 27.05 re B
+Q
+BT
+/F2 7.50 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 562.74 Tm
+(NAK) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 160.08 562.74 Tm
+(Server refuses an invalid request or) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 160.08 553.21 Tm
+(exhausted pool.) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 328.13 562.74 Tm
+(Logged with refusal reason.) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 524.69 507.00 24.00 re B
+Q
+BT
+/F2 7.50 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 535.69 Tm
+(RELEASE) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 160.08 535.69 Tm
+(Client relinquishes a simulated lease.) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 328.13 535.69 Tm
+(Marks client lease inactive for reuse.) Tj
+ET
+BT
+/F2 13.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 514.69 Tm
+(Simplified allocation state) Tj
+ET
+q
+0.972 0.982 0.990 rg
+0.820 0.870 0.910 RG
+0.80 w
+49.00 421.69 m
+199.00 421.69 l
+201.76 421.69 204.00 423.93 204.00 426.69 c
+204.00 486.69 l
+204.00 489.45 201.76 491.69 199.00 491.69 c
+49.00 491.69 l
+46.24 491.69 44.00 489.45 44.00 486.69 c
+44.00 426.69 l
+44.00 423.93 46.24 421.69 49.00 421.69 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+44.00 421.69 3.00 70.00 re f
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 56.00 472.69 Tm
+(1 | DISCOVER) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 457.69 Tm
+(Select a free address or reuse) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 446.69 Tm
+(the client lease.) Tj
+ET
+q
+0.972 0.982 0.990 rg
+0.820 0.870 0.910 RG
+0.80 w
+222.00 421.69 m
+372.00 421.69 l
+374.76 421.69 377.00 423.93 377.00 426.69 c
+377.00 486.69 l
+377.00 489.45 374.76 491.69 372.00 491.69 c
+222.00 491.69 l
+219.24 491.69 217.00 489.45 217.00 486.69 c
+217.00 426.69 l
+217.00 423.93 219.24 421.69 222.00 421.69 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+217.00 421.69 3.00 70.00 re f
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 229.00 472.69 Tm
+(2 | REQUEST) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 229.00 457.69 Tm
+(Confirm matching lease; NAK an) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 229.00 446.69 Tm
+(invalid address.) Tj
+ET
+q
+0.972 0.982 0.990 rg
+0.820 0.870 0.910 RG
+0.80 w
+395.00 421.69 m
+545.00 421.69 l
+547.76 421.69 550.00 423.93 550.00 426.69 c
+550.00 486.69 l
+550.00 489.45 547.76 491.69 545.00 491.69 c
+395.00 491.69 l
+392.24 491.69 390.00 489.45 390.00 486.69 c
+390.00 426.69 l
+390.00 423.93 392.24 421.69 395.00 421.69 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+390.00 421.69 3.00 70.00 re f
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 402.00 472.69 Tm
+(3 | RELEASE) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 402.00 457.69 Tm
+(Return the active lease to the) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 402.00 446.69 Tm
+(pool.) Tj
+ET
+q
+1.000 0.974 0.910 rg
+0.910 0.780 0.530 RG
+0.80 w
+49.00 334.69 m
+546.00 334.69 l
+548.76 334.69 551.00 336.93 551.00 339.69 c
+551.00 404.69 l
+551.00 407.45 548.76 409.69 546.00 409.69 c
+49.00 409.69 l
+46.24 409.69 44.00 407.45 44.00 404.69 c
+44.00 339.69 l
+44.00 336.93 46.24 334.69 49.00 334.69 c
+B
+Q
+q
+0.770 0.480 0.090 rg
+44.00 334.69 4.00 75.00 re f
+Q
+BT
+/F1 8.70 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 391.69 Tm
+(EDUCATIONAL SIMPLIFICATION: the engine marks an address active when it creates the synthetic OFFER. A full) Tj
+ET
+BT
+/F1 8.70 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 379.69 Tm
+(DHCP implementation has additional states, retransmissions, server identifiers, options, relays, client) Tj
+ET
+BT
+/F1 8.70 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 367.69 Tm
+(validation, and lease timers.) Tj
+ET
+BT
+/F1 8.10 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 44.00 320.69 Tm
+([1] R. Droms, Dynamic Host Configuration Protocol, RFC 2131, IETF, March 1997.) Tj
+ET
+q
+0.820 0.870 0.910 RG
+0.70 w
+42.00 32.00 m 553.28 32.00 l S
+Q
+BT
+/F1 7.30 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 42.00 18.00 Tm
+(PROGRAMMING FOR CS | DHCP IMMUNE SYSTEM | TECHNICAL REPORT) Tj
+ET
+BT
+/F1 7.30 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 534.66 18.00 Tm
+(3 / 9) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 21 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 8614 >>
+stream
+BT
+/F2 8.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 42.00 813.89 Tm
+(BIOSEC-LAN) Tj
+ET
+BT
+/F2 8.00 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 499.96 813.89 Tm
+(SYSTEM DESIGN) Tj
+ET
+q
+0.820 0.870 0.910 RG
+0.70 w
+42.00 804.89 m 553.00 804.89 l S
+Q
+BT
+/F2 21.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 773.89 Tm
+(Clean engine and interface boundary) Tj
+ET
+BT
+/F1 9.30 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 742.89 Tm
+(The engine accepts ordinary C++ DTOs and publishes EngineSnapshot values through an observer callback. The) Tj
+ET
+BT
+/F1 9.30 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 730.39 Tm
+(GUI sends commands and renders state; it does not implement DHCP policy or defenses.) Tj
+ET
+q
+0.969 0.980 0.992 rg
+0.820 0.870 0.910 RG
+0.90 w
+53.00 446.89 m
+542.00 446.89 l
+546.97 446.89 551.00 450.92 551.00 455.89 c
+551.00 707.89 l
+551.00 712.86 546.97 716.89 542.00 716.89 c
+53.00 716.89 l
+48.03 716.89 44.00 712.86 44.00 707.89 c
+44.00 455.89 l
+44.00 450.92 48.03 446.89 53.00 446.89 c
+B
+Q
+BT
+/F2 9.00 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 60.00 693.89 Tm
+(QT 6 PRESENTATION LAYER) Tj
+ET
+q
+0.910 0.950 0.980 rg
+0.550 0.680 0.790 RG
+0.90 w
+66.00 621.89 m
+199.00 621.89 l
+202.31 621.89 205.00 624.58 205.00 627.89 c
+205.00 670.89 l
+205.00 674.20 202.31 676.89 199.00 676.89 c
+66.00 676.89 l
+62.69 676.89 60.00 674.20 60.00 670.89 c
+60.00 627.89 l
+60.00 624.58 62.69 621.89 66.00 621.89 c
+B
+Q
+BT
+/F2 8.20 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 111.59 654.89 Tm
+(MainWindow) Tj
+ET
+BT
+/F1 6.60 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 83.69 637.89 Tm
+(widgets, tables, event stream) Tj
+ET
+q
+0.910 0.950 0.980 rg
+0.550 0.680 0.790 RG
+0.90 w
+228.00 621.89 m
+361.00 621.89 l
+364.31 621.89 367.00 624.58 367.00 627.89 c
+367.00 670.89 l
+367.00 674.20 364.31 676.89 361.00 676.89 c
+228.00 676.89 l
+224.69 676.89 222.00 674.20 222.00 670.89 c
+222.00 627.89 l
+222.00 624.58 224.69 621.89 228.00 621.89 c
+B
+Q
+BT
+/F2 8.20 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 267.32 654.89 Tm
+(User controls) Tj
+ET
+BT
+/F1 6.60 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 247.38 637.89 Tm
+(inject, scenario, pause demo) Tj
+ET
+q
+0.910 0.950 0.980 rg
+0.550 0.680 0.790 RG
+0.90 w
+390.00 621.89 m
+523.00 621.89 l
+526.31 621.89 529.00 624.58 529.00 627.89 c
+529.00 670.89 l
+529.00 674.20 526.31 676.89 523.00 676.89 c
+390.00 676.89 l
+386.69 676.89 384.00 674.20 384.00 670.89 c
+384.00 627.89 l
+384.00 624.58 386.69 621.89 390.00 621.89 c
+B
+Q
+BT
+/F2 8.20 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 427.23 654.89 Tm
+(EngineSnapshot) Tj
+ET
+BT
+/F1 6.60 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 409.38 637.89 Tm
+(devices, leases, alerts, log) Tj
+ET
+q
+0.340 0.420 0.520 RG
+1.50 w
+205.00 649.89 m 218.00 649.89 l S
+Q
+q
+0.340 0.420 0.520 rg
+0.340 0.420 0.520 RG
+0.40 w
+218.00 649.89 m
+211.79 646.66 l
+211.79 653.12 l
+h B
+Q
+q
+0.340 0.420 0.520 RG
+1.50 w
+367.00 649.89 m 380.00 649.89 l S
+Q
+q
+0.340 0.420 0.520 rg
+0.340 0.420 0.520 RG
+0.40 w
+380.00 649.89 m
+373.79 646.66 l
+373.79 653.12 l
+h B
+Q
+BT
+/F1 7.20 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 385.00 602.89 Tm
+(observer callback returns snapshot) Tj
+ET
+q
+0.340 0.420 0.520 RG
+0.90 w
+456.00 619.89 m 456.00 589.89 l S
+Q
+q
+0.920 0.980 0.960 rg
+0.100 0.590 0.510 RG
+8.00 w
+59.50 469.89 m
+534.50 469.89 l
+535.33 469.89 536.00 470.56 536.00 471.39 c
+536.00 585.39 l
+536.00 586.22 535.33 586.89 534.50 586.89 c
+59.50 586.89 l
+58.67 586.89 58.00 586.22 58.00 585.39 c
+58.00 471.39 l
+58.00 470.56 58.67 469.89 59.50 469.89 c
+B
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 74.00 563.89 Tm
+(PURE C++17 CORE | STANDARD LIBRARY ONLY) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.590 0.760 0.720 RG
+0.80 w
+77.00 489.89 m
+171.00 489.89 l
+173.76 489.89 176.00 492.13 176.00 494.89 c
+176.00 539.89 l
+176.00 542.65 173.76 544.89 171.00 544.89 c
+77.00 544.89 l
+74.24 544.89 72.00 542.65 72.00 539.89 c
+72.00 494.89 l
+72.00 492.13 74.24 489.89 77.00 489.89 c
+B
+Q
+BT
+/F2 6.70 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 103.50 522.89 Tm
+(ImmuneMemory) Tj
+ET
+BT
+/F1 6.60 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 92.02 504.89 Tm
+(self cells + replay) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.590 0.760 0.720 RG
+0.80 w
+189.00 489.89 m
+283.00 489.89 l
+285.76 489.89 288.00 492.13 288.00 494.89 c
+288.00 539.89 l
+288.00 542.65 285.76 544.89 283.00 544.89 c
+189.00 544.89 l
+186.24 544.89 184.00 542.65 184.00 539.89 c
+184.00 494.89 l
+184.00 492.13 186.24 489.89 189.00 489.89 c
+B
+Q
+BT
+/F2 6.70 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 210.37 522.89 Tm
+(CytokineDefense) Tj
+ET
+BT
+/F1 6.60 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 210.75 504.89 Tm
+(identity + rate) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.590 0.760 0.720 RG
+0.80 w
+301.00 489.89 m
+395.00 489.89 l
+397.76 489.89 400.00 492.13 400.00 494.89 c
+400.00 539.89 l
+400.00 542.65 397.76 544.89 395.00 544.89 c
+301.00 544.89 l
+298.24 544.89 296.00 542.65 296.00 539.89 c
+296.00 494.89 l
+296.00 492.13 298.24 489.89 301.00 489.89 c
+B
+Q
+BT
+/F2 6.70 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 322.37 522.89 Tm
+(AdaptiveLearner) Tj
+ET
+BT
+/F1 6.60 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 324.44 504.89 Tm
+(profile + rule) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.590 0.760 0.720 RG
+0.80 w
+413.00 489.89 m
+507.00 489.89 l
+509.76 489.89 512.00 492.13 512.00 494.89 c
+512.00 539.89 l
+512.00 542.65 509.76 544.89 507.00 544.89 c
+413.00 544.89 l
+410.24 544.89 408.00 542.65 408.00 539.89 c
+408.00 494.89 l
+408.00 492.13 410.24 489.89 413.00 489.89 c
+B
+Q
+BT
+/F2 6.70 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 424.12 522.89 Tm
+(Phagocytosis + Engine) Tj
+ET
+BT
+/F1 6.60 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 439.80 504.89 Tm
+(score + pool) Tj
+ET
+q
+0.340 0.420 0.520 RG
+1.50 w
+294.00 620.89 m 294.00 590.89 l S
+Q
+q
+0.340 0.420 0.520 rg
+0.340 0.420 0.520 RG
+0.40 w
+294.00 590.89 m
+290.77 597.10 l
+297.23 597.10 l
+h B
+Q
+BT
+/F1 6.80 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 301.00 598.89 Tm
+(commands + DHCP DTOs) Tj
+ET
+BT
+/F2 13.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 375.89 Tm
+(Design properties) Tj
+ET
+q
+0.972 0.982 0.990 rg
+0.820 0.870 0.910 RG
+0.80 w
+49.00 261.89 m
+284.00 261.89 l
+286.76 261.89 289.00 264.13 289.00 266.89 c
+289.00 347.89 l
+289.00 350.65 286.76 352.89 284.00 352.89 c
+49.00 352.89 l
+46.24 352.89 44.00 350.65 44.00 347.89 c
+44.00 266.89 l
+44.00 264.13 46.24 261.89 49.00 261.89 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+44.00 261.89 3.00 91.00 re f
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 56.00 333.89 Tm
+(PURE CORE) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 318.89 Tm
+(No Qt, sockets, packet capture, cryptography, or) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 307.89 Tm
+(third-party networking headers in core/.) Tj
+ET
+q
+0.972 0.982 0.990 rg
+0.820 0.870 0.910 RG
+0.80 w
+311.00 261.89 m
+546.00 261.89 l
+548.76 261.89 551.00 264.13 551.00 266.89 c
+551.00 347.89 l
+551.00 350.65 548.76 352.89 546.00 352.89 c
+311.00 352.89 l
+308.24 352.89 306.00 350.65 306.00 347.89 c
+306.00 266.89 l
+306.00 264.13 308.24 261.89 311.00 261.89 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+306.00 261.89 3.00 91.00 re f
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 318.00 333.89 Tm
+(DTO INTERFACE) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 318.00 318.89 Tm
+(Packets, snapshots, alerts, leases, and test results) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 318.00 307.89 Tm
+(cross the GUI boundary as C++ structs.) Tj
+ET
+q
+0.972 0.982 0.990 rg
+0.820 0.870 0.910 RG
+0.80 w
+49.00 173.89 m
+284.00 173.89 l
+286.76 173.89 289.00 176.13 289.00 178.89 c
+289.00 243.89 l
+289.00 246.65 286.76 248.89 284.00 248.89 c
+49.00 248.89 l
+46.24 248.89 44.00 246.65 44.00 243.89 c
+44.00 178.89 l
+44.00 176.13 46.24 173.89 49.00 173.89 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+44.00 173.89 3.00 75.00 re f
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 56.00 229.89 Tm
+(OFFLINE BY DESIGN) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 214.89 Tm
+(All packets and timestamps are generated locally by) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 203.89 Tm
+(the simulator.) Tj
+ET
+q
+0.972 0.982 0.990 rg
+0.820 0.870 0.910 RG
+0.80 w
+311.00 173.89 m
+546.00 173.89 l
+548.76 173.89 551.00 176.13 551.00 178.89 c
+551.00 243.89 l
+551.00 246.65 548.76 248.89 546.00 248.89 c
+311.00 248.89 l
+308.24 248.89 306.00 246.65 306.00 243.89 c
+306.00 178.89 l
+306.00 176.13 308.24 173.89 311.00 173.89 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+306.00 173.89 3.00 75.00 re f
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 318.00 229.89 Tm
+(EVENT OBSERVER) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 318.00 214.89 Tm
+(A callback publishes engine snapshots; GUI actions) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 318.00 203.89 Tm
+(invoke engine methods.) Tj
+ET
+q
+0.820 0.870 0.910 RG
+0.70 w
+42.00 32.00 m 553.28 32.00 l S
+Q
+BT
+/F1 7.30 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 42.00 18.00 Tm
+(PROGRAMMING FOR CS | DHCP IMMUNE SYSTEM | TECHNICAL REPORT) Tj
+ET
+BT
+/F1 7.30 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 534.66 18.00 Tm
+(4 / 9) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 21 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 5789 >>
+stream
+BT
+/F2 8.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 42.00 813.89 Tm
+(BIOSEC-LAN) Tj
+ET
+BT
+/F2 8.00 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 495.88 813.89 Tm
+(IMPLEMENTATION) Tj
+ET
+q
+0.820 0.870 0.910 RG
+0.70 w
+42.00 804.89 m 553.00 804.89 l S
+Q
+BT
+/F2 21.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 773.89 Tm
+(Defense components and data model) Tj
+ET
+q
+0.040 0.070 0.130 rg
+44.00 719.89 507.00 23.00 re f
+Q
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 49.00 727.89 Tm
+(MODULE) Tj
+ET
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 156.87 727.89 Tm
+(RESPONSIBILITY) Tj
+ET
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 426.55 727.89 Tm
+(ANALOGY) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 692.84 507.00 27.05 re B
+Q
+BT
+/F2 7.50 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 706.89 Tm
+(ImmuneMemory) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 156.87 706.89 Tm
+(Trusted self-cell registry, gateway heartbeat check, custom-hashed) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 156.87 697.37 Tm
+(replay antigen set.) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 426.55 706.89 Tm
+(Self/non-self memory.) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 665.79 507.00 27.05 re B
+Q
+BT
+/F2 7.50 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 679.84 Tm
+(CytokineDefense) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 156.87 679.84 Tm
+(Frame/payload MAC consistency and per-client sliding-window) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 156.87 670.31 Tm
+(throttling.) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 426.55 679.84 Tm
+(Warning signal and response.) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 638.74 507.00 27.05 re B
+Q
+BT
+/F2 7.50 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 652.79 Tm
+(AdaptiveLearner) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 156.87 652.79 Tm
+(Smoothed request-rate profile; chooses 8 or 4 untrusted requests) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 156.87 643.26 Tm
+(per five-second window.) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 426.55 652.79 Tm
+(Adaptive response.) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 614.74 507.00 24.00 re B
+Q
+BT
+/F2 7.50 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 625.74 Tm
+(PhagocytosisEngine) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 156.87 625.74 Tm
+(Bounded anomaly score; quarantine threshold 0.55.) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 426.55 625.74 Tm
+(Isolation.) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 587.69 507.00 27.05 re B
+Q
+BT
+/F2 7.50 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 601.74 Tm
+(BioSecDhcpEngine) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 156.87 601.74 Tm
+(Orchestrates checks, pool, leases, alerts, snapshots, and) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 156.87 592.21 Tm
+(scenarios.) Tj
+ET
+BT
+/F1 7.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 426.55 601.74 Tm
+(Coordinator.) Tj
+ET
+BT
+/F2 13.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 579.69 Tm
+(Packet and state DTOs) Tj
+ET
+q
+0.040 0.070 0.130 rg
+44.00 533.69 507.00 23.00 re f
+Q
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 49.00 541.69 Tm
+(STRUCT) Tj
+ET
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 175.75 541.69 Tm
+(FIELDS / PURPOSE) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 509.69 507.00 24.00 re B
+Q
+BT
+/F2 7.60 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 520.69 Tm
+(DhcpPacket) Tj
+ET
+BT
+/F1 7.60 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 175.75 520.69 Tm
+(Frame MAC, payload MAC, requested/assigned IP, transaction ID, type, timestamp.) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 485.69 507.00 24.00 re B
+Q
+BT
+/F2 7.60 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 496.69 Tm
+(DeviceCell) Tj
+ET
+BT
+/F1 7.60 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 175.75 496.69 Tm
+(MAC, label, trusted/quarantined state, baseline rate.) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 461.69 507.00 24.00 re B
+Q
+BT
+/F2 7.60 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 472.69 Tm
+(LeaseRecord) Tj
+ET
+BT
+/F1 7.60 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 175.75 472.69 Tm
+(Client MAC, IP address, expiry timestamp, active flag.) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 437.69 507.00 24.00 re B
+Q
+BT
+/F2 7.60 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 448.69 Tm
+(AlertEvent) Tj
+ET
+BT
+/F1 7.60 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 175.75 448.69 Tm
+(Time, severity, source MAC, title, details, anomaly score.) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 413.69 507.00 24.00 re B
+Q
+BT
+/F2 7.60 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 424.69 Tm
+(EngineSnapshot) Tj
+ET
+BT
+/F1 7.60 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 175.75 424.69 Tm
+(Devices, leases, alerts, log, processed/blocked counts, free pool size.) Tj
+ET
+BT
+/F2 13.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 405.69 Tm
+(Anomaly score) Tj
+ET
+q
+0.940 0.980 0.970 rg
+0.740 0.880 0.840 RG
+0.80 w
+49.00 334.69 m
+546.00 334.69 l
+548.76 334.69 551.00 336.93 551.00 339.69 c
+551.00 377.69 l
+551.00 380.45 548.76 382.69 546.00 382.69 c
+49.00 382.69 l
+46.24 382.69 44.00 380.45 44.00 377.69 c
+44.00 339.69 l
+44.00 336.93 46.24 334.69 49.00 334.69 c
+B
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 58.00 353.69 Tm
+(min\(1.0, 0.62*spoof + 0.48*throttled + 0.55*replay + 0.12*unknown\)) Tj
+ET
+BT
+/F1 8.30 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 323.69 Tm
+(Each flag contributes only when true. A score of 0.55 or higher quarantines a non-gateway source. Gateway spoof is) Tj
+ET
+BT
+/F1 8.30 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 312.69 Tm
+(alerted and blocked; the trusted gateway itself is never quarantined.) Tj
+ET
+q
+0.820 0.870 0.910 RG
+0.70 w
+42.00 32.00 m 553.28 32.00 l S
+Q
+BT
+/F1 7.30 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 42.00 18.00 Tm
+(PROGRAMMING FOR CS | DHCP IMMUNE SYSTEM | TECHNICAL REPORT) Tj
+ET
+BT
+/F1 7.30 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 534.66 18.00 Tm
+(5 / 9) Tj
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 21 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 7152 >>
+stream
+BT
+/F2 8.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 42.00 813.89 Tm
+(BIOSEC-LAN) Tj
+ET
+BT
+/F2 8.00 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 516.28 813.89 Tm
+(ALGORITHM) Tj
+ET
+q
+0.820 0.870 0.910 RG
+0.70 w
+42.00 804.89 m 553.00 804.89 l S
+Q
+BT
+/F2 21.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 773.89 Tm
+(Step-by-step packet procedure) Tj
+ET
+q
+0.040 0.490 0.450 rg
+0.040 0.490 0.450 RG
+0.50 w
+56.00 718.89 m
+56.00 718.89 l
+62.63 718.89 68.00 724.26 68.00 730.89 c
+68.00 730.89 l
+68.00 737.52 62.63 742.89 56.00 742.89 c
+56.00 742.89 l
+49.37 742.89 44.00 737.52 44.00 730.89 c
+44.00 730.89 l
+44.00 724.26 49.37 718.89 56.00 718.89 c
+B
+Q
+BT
+/F2 8.50 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 53.83 726.89 Tm
+(1) Tj
+ET
+BT
+/F2 9.10 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 79.00 732.89 Tm
+(Initialize) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 79.00 719.89 Tm
+(Create a ten-address pool, register gateway/server/trusted clients, reset counters, and initialize the) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 79.00 709.09 Tm
+(synthetic clock.) Tj
+ET
+q
+0.040 0.490 0.450 rg
+0.040 0.490 0.450 RG
+0.50 w
+56.00 671.29 m
+56.00 671.29 l
+62.63 671.29 68.00 676.66 68.00 683.29 c
+68.00 683.29 l
+68.00 689.92 62.63 695.29 56.00 695.29 c
+56.00 695.29 l
+49.37 695.29 44.00 689.92 44.00 683.29 c
+44.00 683.29 l
+44.00 676.66 49.37 671.29 56.00 671.29 c
+B
+Q
+BT
+/F2 8.50 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 53.83 679.29 Tm
+(2) Tj
+ET
+BT
+/F2 9.10 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 79.00 685.29 Tm
+(Build packet DTO) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 79.00 672.29 Tm
+(Use DHCP type, frame MAC, payload client MAC, requested IP, transaction ID, and timestamp.) Tj
+ET
+q
+0.040 0.490 0.450 rg
+0.040 0.490 0.450 RG
+0.50 w
+56.00 627.29 m
+56.00 627.29 l
+62.63 627.29 68.00 632.66 68.00 639.29 c
+68.00 639.29 l
+68.00 645.92 62.63 651.29 56.00 651.29 c
+56.00 651.29 l
+49.37 651.29 44.00 645.92 44.00 639.29 c
+44.00 639.29 l
+44.00 632.66 49.37 627.29 56.00 627.29 c
+B
+Q
+BT
+/F2 8.50 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 53.83 635.29 Tm
+(3) Tj
+ET
+BT
+/F2 9.10 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 79.00 641.29 Tm
+(Quarantine gate) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 79.00 628.29 Tm
+(If source is already quarantined, block immediately and log the event.) Tj
+ET
+q
+0.040 0.490 0.450 rg
+0.040 0.490 0.450 RG
+0.50 w
+56.00 583.29 m
+56.00 583.29 l
+62.63 583.29 68.00 588.66 68.00 595.29 c
+68.00 595.29 l
+68.00 601.92 62.63 607.29 56.00 607.29 c
+56.00 607.29 l
+49.37 607.29 44.00 601.92 44.00 595.29 c
+44.00 595.29 l
+44.00 588.66 49.37 583.29 56.00 583.29 c
+B
+Q
+BT
+/F2 8.50 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 53.83 591.29 Tm
+(4) Tj
+ET
+BT
+/F2 9.10 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 79.00 597.29 Tm
+(Generate adaptive rule) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 79.00 584.29 Tm
+(Use the client EWMA rate. Untrusted limit: 8 per five seconds by default; 4 if learned rate exceeds 5 per) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 79.00 573.49 Tm
+(second.) Tj
+ET
+q
+0.040 0.490 0.450 rg
+0.040 0.490 0.450 RG
+0.50 w
+56.00 535.69 m
+56.00 535.69 l
+62.63 535.69 68.00 541.06 68.00 547.69 c
+68.00 547.69 l
+68.00 554.32 62.63 559.69 56.00 559.69 c
+56.00 559.69 l
+49.37 559.69 44.00 554.32 44.00 547.69 c
+44.00 547.69 l
+44.00 541.06 49.37 535.69 56.00 535.69 c
+B
+Q
+BT
+/F2 8.50 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 53.83 543.69 Tm
+(5) Tj
+ET
+BT
+/F2 9.10 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 79.00 549.69 Tm
+(Identity and rate inspection) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 79.00 536.69 Tm
+(Reject empty or mismatched MAC values. For DISCOVER, REQUEST, RELEASE, update the per-client window and) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 79.00 525.89 Tm
+(throttle over-limit untrusted bursts.) Tj
+ET
+q
+0.040 0.490 0.450 rg
+0.040 0.490 0.450 RG
+0.50 w
+56.00 488.09 m
+56.00 488.09 l
+62.63 488.09 68.00 493.46 68.00 500.09 c
+68.00 500.09 l
+68.00 506.72 62.63 512.09 56.00 512.09 c
+56.00 512.09 l
+49.37 512.09 44.00 506.72 44.00 500.09 c
+44.00 500.09 l
+44.00 493.46 49.37 488.09 56.00 488.09 c
+B
+Q
+BT
+/F2 8.50 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 53.83 496.09 Tm
+(6) Tj
+ET
+BT
+/F2 9.10 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 79.00 502.09 Tm
+(Replay check) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 79.00 489.09 Tm
+(Remember \(frame MAC, transaction ID, message type\). Reject an already seen tuple.) Tj
+ET
+q
+0.040 0.490 0.450 rg
+0.040 0.490 0.450 RG
+0.50 w
+56.00 444.09 m
+56.00 444.09 l
+62.63 444.09 68.00 449.46 68.00 456.09 c
+68.00 456.09 l
+68.00 462.72 62.63 468.09 56.00 468.09 c
+56.00 468.09 l
+49.37 468.09 44.00 462.72 44.00 456.09 c
+44.00 456.09 l
+44.00 449.46 49.37 444.09 56.00 444.09 c
+B
+Q
+BT
+/F2 8.50 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 53.83 452.09 Tm
+(7) Tj
+ET
+BT
+/F2 9.10 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 79.00 458.09 Tm
+(Score and alert) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 79.00 445.09 Tm
+(Calculate anomaly score. Rejected packets create alerts; score >= 0.55 quarantines non-gateway sources and) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 79.00 434.29 Tm
+(logs an internal broadcast.) Tj
+ET
+q
+0.040 0.490 0.450 rg
+0.040 0.490 0.450 RG
+0.50 w
+56.00 396.49 m
+56.00 396.49 l
+62.63 396.49 68.00 401.86 68.00 408.49 c
+68.00 408.49 l
+68.00 415.12 62.63 420.49 56.00 420.49 c
+56.00 420.49 l
+49.37 420.49 44.00 415.12 44.00 408.49 c
+44.00 408.49 l
+44.00 401.86 49.37 396.49 56.00 396.49 c
+B
+Q
+BT
+/F2 8.50 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 53.83 404.49 Tm
+(8) Tj
+ET
+BT
+/F2 9.10 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 79.00 410.49 Tm
+(Apply DHCP action) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 79.00 397.49 Tm
+(DISCOVER offers or NAKs; REQUEST ACKs matching lease, NAKs invalid requested IP, or allocates if IP was) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 79.00 386.69 Tm
+(omitted; RELEASE frees lease.) Tj
+ET
+q
+0.040 0.490 0.450 rg
+0.040 0.490 0.450 RG
+0.50 w
+56.00 348.89 m
+56.00 348.89 l
+62.63 348.89 68.00 354.26 68.00 360.89 c
+68.00 360.89 l
+68.00 367.52 62.63 372.89 56.00 372.89 c
+56.00 372.89 l
+49.37 372.89 44.00 367.52 44.00 360.89 c
+44.00 360.89 l
+44.00 354.26 49.37 348.89 56.00 348.89 c
+B
+Q
+BT
+/F2 8.50 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 53.83 356.89 Tm
+(9) Tj
+ET
+BT
+/F2 9.10 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 79.00 362.89 Tm
+(Publish state) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 79.00 349.89 Tm
+(Append decision to event stream and publish snapshot. Scenario mode records pass/fail.) Tj
+ET
+q
+0.940 0.980 0.970 rg
+0.740 0.880 0.840 RG
+0.80 w
+49.00 53.89 m
+546.00 53.89 l
+548.76 53.89 551.00 56.13 551.00 58.89 c
+551.00 104.89 l
+551.00 107.65 548.76 109.89 546.00 109.89 c
+49.00 109.89 l
+46.24 109.89 44.00 107.65 44.00 104.89 c
+44.00 58.89 l
+44.00 56.13 46.24 53.89 49.00 53.89 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+44.00 53.89 4.00 56.00 re f
+Q
+BT
+/F1 8.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 88.89 Tm
+(ORDER MATTERS: blocked messages never allocate or release an address. Defense checks run before the DHCP) Tj
+ET
+BT
+/F1 8.50 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 76.89 Tm
+(action.) Tj
+ET
+q
+0.820 0.870 0.910 RG
+0.70 w
+42.00 32.00 m 553.28 32.00 l S
+Q
+BT
+/F1 7.30 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 42.00 18.00 Tm
+(PROGRAMMING FOR CS | DHCP IMMUNE SYSTEM | TECHNICAL REPORT) Tj
+ET
+BT
+/F1 7.30 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 534.66 18.00 Tm
+(6 / 9) Tj
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 21 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 7876 >>
+stream
+BT
+/F2 8.00 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 35.00 567.28 Tm
+(BIOSEC-LAN | DHCP DEFENSE FLOWCHART) Tj
+ET
+BT
+/F1 8.00 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 737.64 567.28 Tm
+(ALGORITHM DIAGRAM) Tj
+ET
+q
+0.820 0.870 0.910 RG
+0.70 w
+35.00 558.28 m 807.00 558.28 l S
+Q
+BT
+/F2 19.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 35.00 528.28 Tm
+(Packet decision flow) Tj
+ET
+q
+0.930 0.960 0.980 rg
+0.480 0.590 0.700 RG
+1.10 w
+336.00 473.28 m
+504.00 473.28 l
+507.31 473.28 510.00 475.97 510.00 479.28 c
+510.00 501.28 l
+510.00 504.59 507.31 507.28 504.00 507.28 c
+336.00 507.28 l
+332.69 507.28 330.00 504.59 330.00 501.28 c
+330.00 479.28 l
+330.00 475.97 332.69 473.28 336.00 473.28 c
+B
+Q
+BT
+/F2 8.30 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 375.55 490.28 Tm
+(Synthetic DHCP packet) Tj
+ET
+q
+0.340 0.420 0.520 RG
+1.10 w
+420.00 473.28 m 420.00 455.28 l S
+Q
+q
+0.340 0.420 0.520 rg
+0.340 0.420 0.520 RG
+0.40 w
+420.00 455.28 m
+416.77 461.49 l
+423.23 461.49 l
+h B
+Q
+q
+0.990 0.960 0.880 rg
+0.770 0.480 0.090 RG
+1.10 w
+420.00 455.28 m
+494.00 432.28 l
+420.00 409.28 l
+346.00 432.28 l
+h B
+Q
+BT
+/F2 8.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 379.20 435.28 Tm
+(Already quarantined?) Tj
+ET
+BT
+/F1 6.50 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 378.56 422.28 Tm
+(virtual quarantine lookup) Tj
+ET
+q
+0.340 0.420 0.520 RG
+1.10 w
+346.00 432.28 m 190.00 432.28 l S
+Q
+q
+0.340 0.420 0.520 rg
+0.340 0.420 0.520 RG
+0.40 w
+190.00 432.28 m
+196.21 435.51 l
+196.21 429.05 l
+h B
+Q
+BT
+/F2 6.50 Tf
+0.780 0.230 0.290 rg
+1 0 0 1 268.03 440.28 Tm
+(YES) Tj
+ET
+q
+0.990 0.930 0.930 rg
+0.780 0.230 0.290 RG
+1.10 w
+40.00 412.78 m
+184.00 412.78 l
+187.31 412.78 190.00 415.47 190.00 418.78 c
+190.00 445.78 l
+190.00 449.09 187.31 451.78 184.00 451.78 c
+40.00 451.78 l
+36.69 451.78 34.00 449.09 34.00 445.78 c
+34.00 418.78 l
+34.00 415.47 36.69 412.78 40.00 412.78 c
+B
+Q
+BT
+/F2 8.30 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 88.72 435.28 Tm
+(Block + log) Tj
+ET
+BT
+/F1 6.60 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 88.44 421.28 Tm
+(no pool action) Tj
+ET
+q
+0.340 0.420 0.520 RG
+1.10 w
+420.00 409.28 m 420.00 388.28 l S
+Q
+q
+0.340 0.420 0.520 rg
+0.340 0.420 0.520 RG
+0.40 w
+420.00 388.28 m
+416.77 394.49 l
+423.23 394.49 l
+h B
+Q
+BT
+/F2 6.50 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 430.00 394.28 Tm
+(NO) Tj
+ET
+q
+0.990 0.960 0.880 rg
+0.770 0.480 0.090 RG
+1.10 w
+420.00 388.28 m
+502.50 363.28 l
+420.00 338.28 l
+337.50 363.28 l
+h B
+Q
+BT
+/F2 8.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 377.16 366.28 Tm
+(MAC identities match?) Tj
+ET
+BT
+/F1 6.50 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 371.93 353.28 Tm
+(frame source = DHCP client ID) Tj
+ET
+q
+0.340 0.420 0.520 RG
+1.10 w
+502.00 363.28 m 620.00 363.28 l S
+Q
+q
+0.340 0.420 0.520 rg
+0.340 0.420 0.520 RG
+0.40 w
+620.00 363.28 m
+613.79 360.05 l
+613.79 366.51 l
+h B
+Q
+BT
+/F2 6.50 Tf
+0.780 0.230 0.290 rg
+1 0 0 1 554.68 371.28 Tm
+(NO) Tj
+ET
+q
+0.990 0.930 0.930 rg
+0.780 0.230 0.290 RG
+1.10 w
+626.00 340.78 m
+782.00 340.78 l
+785.31 340.78 788.00 343.47 788.00 346.78 c
+788.00 379.78 l
+788.00 383.09 785.31 385.78 782.00 385.78 c
+626.00 385.78 l
+622.69 385.78 620.00 383.09 620.00 379.78 c
+620.00 346.78 l
+620.00 343.47 622.69 340.78 626.00 340.78 c
+B
+Q
+BT
+/F2 8.30 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 674.37 366.28 Tm
+(Reject + alert) Tj
+ET
+BT
+/F1 6.60 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 668.66 352.28 Tm
+(preserve gateway cell) Tj
+ET
+q
+0.340 0.420 0.520 RG
+1.10 w
+420.00 338.28 m 420.00 316.28 l S
+Q
+q
+0.340 0.420 0.520 rg
+0.340 0.420 0.520 RG
+0.40 w
+420.00 316.28 m
+416.77 322.49 l
+423.23 322.49 l
+h B
+Q
+BT
+/F2 6.50 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 430.00 323.28 Tm
+(YES) Tj
+ET
+q
+0.940 0.980 0.970 rg
+0.040 0.490 0.450 RG
+1.10 w
+302.00 274.28 m
+538.00 274.28 l
+541.31 274.28 544.00 276.97 544.00 280.28 c
+544.00 310.28 l
+544.00 313.59 541.31 316.28 538.00 316.28 c
+302.00 316.28 l
+298.69 316.28 296.00 313.59 296.00 310.28 c
+296.00 280.28 l
+296.00 276.97 298.69 274.28 302.00 274.28 c
+B
+Q
+BT
+/F2 8.30 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 360.74 298.28 Tm
+(Rate-check eligible messages) Tj
+ET
+BT
+/F1 6.60 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 345.95 284.28 Tm
+(sliding window: DISCOVER / REQUEST / RELEASE) Tj
+ET
+q
+0.340 0.420 0.520 RG
+1.10 w
+420.00 274.28 m 420.00 256.28 l S
+Q
+q
+0.340 0.420 0.520 rg
+0.340 0.420 0.520 RG
+0.40 w
+420.00 256.28 m
+416.77 262.49 l
+423.23 262.49 l
+h B
+Q
+q
+0.990 0.960 0.880 rg
+0.770 0.480 0.090 RG
+1.10 w
+420.00 256.28 m
+500.00 232.28 l
+420.00 208.28 l
+340.00 232.28 l
+h B
+Q
+BT
+/F2 8.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 397.56 235.28 Tm
+(Over limit?) Tj
+ET
+BT
+/F1 6.50 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 393.48 222.28 Tm
+(untrusted source) Tj
+ET
+q
+0.340 0.420 0.520 RG
+1.10 w
+340.00 232.28 m 190.00 232.28 l S
+Q
+q
+0.340 0.420 0.520 rg
+0.340 0.420 0.520 RG
+0.40 w
+190.00 232.28 m
+196.21 235.51 l
+196.21 229.05 l
+h B
+Q
+BT
+/F2 6.50 Tf
+0.780 0.230 0.290 rg
+1 0 0 1 260.03 240.28 Tm
+(YES) Tj
+ET
+q
+0.990 0.930 0.930 rg
+0.780 0.230 0.290 RG
+1.10 w
+40.00 209.78 m
+184.00 209.78 l
+187.31 209.78 190.00 212.47 190.00 215.78 c
+190.00 248.78 l
+190.00 252.09 187.31 254.78 184.00 254.78 c
+40.00 254.78 l
+36.69 254.78 34.00 252.09 34.00 248.78 c
+34.00 215.78 l
+34.00 212.47 36.69 209.78 40.00 209.78 c
+B
+Q
+BT
+/F2 8.30 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 95.07 235.28 Tm
+(Throttle) Tj
+ET
+BT
+/F1 6.60 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 81.71 221.28 Tm
+(alert + quarantine) Tj
+ET
+q
+0.340 0.420 0.520 RG
+1.10 w
+420.00 208.28 m 420.00 187.28 l S
+Q
+q
+0.340 0.420 0.520 rg
+0.340 0.420 0.520 RG
+0.40 w
+420.00 187.28 m
+416.77 193.49 l
+423.23 193.49 l
+h B
+Q
+BT
+/F2 6.50 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 430.00 194.28 Tm
+(NO) Tj
+ET
+q
+0.990 0.960 0.880 rg
+0.770 0.480 0.090 RG
+1.10 w
+420.00 187.28 m
+497.50 163.28 l
+420.00 139.28 l
+342.50 163.28 l
+h B
+Q
+BT
+/F2 8.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 395.52 166.28 Tm
+(Seen before?) Tj
+ET
+BT
+/F1 6.50 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 375.25 153.28 Tm
+(MAC + transaction ID + type) Tj
+ET
+q
+0.340 0.420 0.520 RG
+1.10 w
+497.00 163.28 m 620.00 163.28 l S
+Q
+q
+0.340 0.420 0.520 rg
+0.340 0.420 0.520 RG
+0.40 w
+620.00 163.28 m
+613.79 160.05 l
+613.79 166.51 l
+h B
+Q
+BT
+/F2 6.50 Tf
+0.780 0.230 0.290 rg
+1 0 0 1 554.03 171.28 Tm
+(YES) Tj
+ET
+q
+0.990 0.930 0.930 rg
+0.780 0.230 0.290 RG
+1.10 w
+626.00 141.78 m
+782.00 141.78 l
+785.31 141.78 788.00 144.47 788.00 147.78 c
+788.00 178.78 l
+788.00 182.09 785.31 184.78 782.00 184.78 c
+626.00 184.78 l
+622.69 184.78 620.00 182.09 620.00 178.78 c
+620.00 147.78 l
+620.00 144.47 622.69 141.78 626.00 141.78 c
+B
+Q
+BT
+/F2 8.30 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 676.49 166.28 Tm
+(Reject replay) Tj
+ET
+BT
+/F1 6.60 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 680.44 152.28 Tm
+(no DHCP action) Tj
+ET
+q
+0.340 0.420 0.520 RG
+1.10 w
+420.00 139.28 m 420.00 117.28 l S
+Q
+q
+0.340 0.420 0.520 rg
+0.340 0.420 0.520 RG
+0.40 w
+420.00 117.28 m
+416.77 123.49 l
+423.23 123.49 l
+h B
+Q
+BT
+/F2 6.50 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 430.00 123.28 Tm
+(NO) Tj
+ET
+q
+0.930 0.960 0.980 rg
+0.480 0.590 0.700 RG
+1.10 w
+261.00 70.28 m
+579.00 70.28 l
+582.31 70.28 585.00 72.97 585.00 76.28 c
+585.00 108.28 l
+585.00 111.59 582.31 114.28 579.00 114.28 c
+261.00 114.28 l
+257.69 114.28 255.00 111.59 255.00 108.28 c
+255.00 76.28 l
+255.00 72.97 257.69 70.28 261.00 70.28 c
+B
+Q
+BT
+/F2 8.30 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 384.02 95.28 Tm
+(Apply DHCP action) Tj
+ET
+BT
+/F1 6.60 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 308.92 81.28 Tm
+(DISCOVER -> OFFER/NAK | REQUEST -> ACK/NAK | RELEASE -> free lease) Tj
+ET
+q
+0.340 0.420 0.520 RG
+1.10 w
+420.00 70.28 m 420.00 49.28 l S
+Q
+q
+0.340 0.420 0.520 rg
+0.340 0.420 0.520 RG
+0.40 w
+420.00 49.28 m
+416.77 55.49 l
+423.23 55.49 l
+h B
+Q
+q
+0.900 0.970 0.950 rg
+0.040 0.490 0.450 RG
+1.10 w
+286.00 18.28 m
+554.00 18.28 l
+557.31 18.28 560.00 20.97 560.00 24.28 c
+560.00 42.28 l
+560.00 45.59 557.31 48.28 554.00 48.28 c
+286.00 48.28 l
+282.69 48.28 280.00 45.59 280.00 42.28 c
+280.00 24.28 l
+280.00 20.97 282.69 18.28 286.00 18.28 c
+B
+Q
+BT
+/F2 8.30 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 364.97 33.28 Tm
+(Publish snapshot and event) Tj
+ET
+BT
+/F1 7.00 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 35.00 7.28 Tm
+(Green: continue | Amber: decision | Red: reject / throttle / quarantine) Tj
+ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 21 0 R /MediaBox [0 0 841.89 595.28] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 7496 >>
+stream
+BT
+/F2 8.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 42.00 813.89 Tm
+(BIOSEC-LAN) Tj
+ET
+BT
+/F2 8.00 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 504.04 813.89 Tm
+(VERIFICATION) Tj
+ET
+q
+0.820 0.870 0.910 RG
+0.70 w
+42.00 804.89 m 553.00 804.89 l S
+Q
+BT
+/F2 21.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 773.89 Tm
+(Built-in scenario suite) Tj
+ET
+q
+0.040 0.070 0.130 rg
+44.00 719.89 507.00 23.00 re f
+Q
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 49.00 727.89 Tm
+(#) Tj
+ET
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 88.00 727.89 Tm
+(SCENARIO) Tj
+ET
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 227.29 727.89 Tm
+(EXPECTED CHECK) Tj
+ET
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 494.71 727.89 Tm
+(RESULT) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 695.89 507.00 24.00 re B
+Q
+BT
+/F2 7.25 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 706.89 Tm
+(1) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 88.00 706.89 Tm
+(Normal DHCP handshake) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 227.29 706.89 Tm
+(Trusted DISCOVER and REQUEST complete allocation.) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 494.71 706.89 Tm
+(PASS) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 671.89 507.00 24.00 re B
+Q
+BT
+/F2 7.25 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 682.89 Tm
+(2) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 88.00 682.89 Tm
+(DHCP starvation burst) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 227.29 682.89 Tm
+(Untrusted burst is throttled and quarantined.) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 494.71 682.89 Tm
+(PASS) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 647.89 507.00 24.00 re B
+Q
+BT
+/F2 7.25 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 658.89 Tm
+(3) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 88.00 658.89 Tm
+(Frame/payload MAC spoofing) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 227.29 658.89 Tm
+(Mismatched identity is rejected and alerted.) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 494.71 658.89 Tm
+(PASS) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 623.89 507.00 24.00 re B
+Q
+BT
+/F2 7.25 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 634.89 Tm
+(4) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 88.00 634.89 Tm
+(Gateway preservation) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 227.29 634.89 Tm
+(Spoof blocked; gateway self-cell remains registered.) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 494.71 634.89 Tm
+(PASS) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 599.89 507.00 24.00 re B
+Q
+BT
+/F2 7.25 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 610.89 Tm
+(5) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 88.00 610.89 Tm
+(Lease release and reuse) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 227.29 610.89 Tm
+(Released address becomes available again.) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 494.71 610.89 Tm
+(PASS) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 575.89 507.00 24.00 re B
+Q
+BT
+/F2 7.25 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 586.89 Tm
+(6) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 88.00 586.89 Tm
+(Unknown client admission) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 227.29 586.89 Tm
+(First well-formed packet is admitted.) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 494.71 586.89 Tm
+(PASS) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 551.89 507.00 24.00 re B
+Q
+BT
+/F2 7.25 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 562.89 Tm
+(7) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 88.00 562.89 Tm
+(Replay resistance) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 227.29 562.89 Tm
+(Repeated antigen tuple is rejected.) Tj
+ET
+BT
+/F1 7.25 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 494.71 562.89 Tm
+(PASS) Tj
+ET
+BT
+/F2 13.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 542.89 Tm
+(Automated verification) Tj
+ET
+BT
+/F1 8.80 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 519.89 Tm
+(CTest target biosec_core_scenarios executes the built-in scenarios and checks repeated DISCOVER idempotence,) Tj
+ET
+BT
+/F1 8.80 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 507.89 Tm
+(lease reuse, NAK for an invalid requested address, continued quarantine, gateway registry preservation, and) Tj
+ET
+BT
+/F1 8.80 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 495.89 Tm
+(alert visibility for spoofed gateway identity.) Tj
+ET
+q
+0.972 0.982 0.990 rg
+0.820 0.870 0.910 RG
+0.80 w
+49.00 403.89 m
+284.00 403.89 l
+286.76 403.89 289.00 406.13 289.00 408.89 c
+289.00 471.89 l
+289.00 474.65 286.76 476.89 284.00 476.89 c
+49.00 476.89 l
+46.24 476.89 44.00 474.65 44.00 471.89 c
+44.00 408.89 l
+44.00 406.13 46.24 403.89 49.00 403.89 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+44.00 403.89 3.00 73.00 re f
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 56.00 457.89 Tm
+(BUILD) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 442.89 Tm
+(CMake + Ninja + Qt 6.12.1 Widgets + matching MinGW) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 431.89 Tm
+(15.1.) Tj
+ET
+q
+0.972 0.982 0.990 rg
+0.820 0.870 0.910 RG
+0.80 w
+311.00 403.89 m
+546.00 403.89 l
+548.76 403.89 551.00 406.13 551.00 408.89 c
+551.00 471.89 l
+551.00 474.65 548.76 476.89 546.00 476.89 c
+311.00 476.89 l
+308.24 476.89 306.00 474.65 306.00 471.89 c
+306.00 408.89 l
+306.00 406.13 308.24 403.89 311.00 403.89 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+306.00 403.89 3.00 73.00 re f
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 318.00 457.89 Tm
+(TEST) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 318.00 442.89 Tm
+(CTest: 1 registered test target, all assertions) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 318.00 431.89 Tm
+(passed.) Tj
+ET
+BT
+/F2 13.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 388.89 Tm
+(Dashboard guide) Tj
+ET
+q
+0.040 0.070 0.130 rg
+44.00 342.89 507.00 23.00 re f
+Q
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 49.00 350.89 Tm
+(DASHBOARD ITEM) Tj
+ET
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 192.28 350.89 Tm
+(WHAT IT MEANS) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 318.89 507.00 24.00 re B
+Q
+BT
+/F2 8.00 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 329.89 Tm
+(Packets Processed) Tj
+ET
+BT
+/F1 8.00 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 192.28 329.89 Tm
+(Number of simulated DHCP messages.) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 294.89 507.00 24.00 re B
+Q
+BT
+/F2 8.00 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 305.89 Tm
+(Threats Blocked) Tj
+ET
+BT
+/F1 8.00 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 192.28 305.89 Tm
+(Rejected or quarantined messages.) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 270.89 507.00 24.00 re B
+Q
+BT
+/F2 8.00 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 281.89 Tm
+(Pool Available) Tj
+ET
+BT
+/F1 8.00 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 192.28 281.89 Tm
+(Free addresses remaining in the ten-address pool.) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 246.89 507.00 24.00 re B
+Q
+BT
+/F2 8.00 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 257.89 Tm
+(Operations tab) Tj
+ET
+BT
+/F1 8.00 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 192.28 257.89 Tm
+(Event stream, lease list, and trusted-device registry.) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 222.89 507.00 24.00 re B
+Q
+BT
+/F2 8.00 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 233.89 Tm
+(Defense Model tab) Tj
+ET
+BT
+/F1 8.00 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 192.28 233.89 Tm
+(Short explanation of the defense pipeline.) Tj
+ET
+q
+0.820 0.870 0.910 RG
+0.70 w
+42.00 32.00 m 553.28 32.00 l S
+Q
+BT
+/F1 7.30 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 42.00 18.00 Tm
+(PROGRAMMING FOR CS | DHCP IMMUNE SYSTEM | TECHNICAL REPORT) Tj
+ET
+BT
+/F1 7.30 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 534.66 18.00 Tm
+(8 / 9) Tj
+ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 21 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 6505 >>
+stream
+BT
+/F2 8.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 42.00 813.89 Tm
+(BIOSEC-LAN) Tj
+ET
+BT
+/F2 8.00 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 520.36 813.89 Tm
+(DELIVERY) Tj
+ET
+q
+0.820 0.870 0.910 RG
+0.70 w
+42.00 804.89 m 553.00 804.89 l S
+Q
+BT
+/F2 21.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 773.89 Tm
+(Project map and operation) Tj
+ET
+q
+0.040 0.070 0.130 rg
+44.00 719.89 507.00 23.00 re f
+Q
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 49.00 727.89 Tm
+(PATH) Tj
+ET
+BT
+/F2 7.70 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 230.86 727.89 Tm
+(PURPOSE) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 695.89 507.00 24.00 re B
+Q
+BT
+/F2 7.40 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 706.89 Tm
+(CMakeLists.txt) Tj
+ET
+BT
+/F1 7.40 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 230.86 706.89 Tm
+(Targets, Qt Widgets link, CTest registration.) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 671.89 507.00 24.00 re B
+Q
+BT
+/F2 7.40 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 682.89 Tm
+(core/DhcpTypes.hpp) Tj
+ET
+BT
+/F1 7.40 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 230.86 682.89 Tm
+(Packet, device, lease, alert, result, snapshot DTOs.) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 647.89 507.00 24.00 re B
+Q
+BT
+/F2 7.40 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 658.89 Tm
+(core/ImmuneMemory.*) Tj
+ET
+BT
+/F1 7.40 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 230.86 658.89 Tm
+(Self cells, replay tags, heartbeat verification.) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 623.89 507.00 24.00 re B
+Q
+BT
+/F2 7.40 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 634.89 Tm
+(core/CytokineDefense.*) Tj
+ET
+BT
+/F1 7.40 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 230.86 634.89 Tm
+(MAC identity and rate window.) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 599.89 507.00 24.00 re B
+Q
+BT
+/F2 7.40 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 610.89 Tm
+(core/AdaptiveLearner.*) Tj
+ET
+BT
+/F1 7.40 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 230.86 610.89 Tm
+(Request rate profile and dynamic threshold.) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 575.89 507.00 24.00 re B
+Q
+BT
+/F2 7.40 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 586.89 Tm
+(core/PhagocytosisEngine.*) Tj
+ET
+BT
+/F1 7.40 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 230.86 586.89 Tm
+(Anomaly score and quarantine threshold.) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 551.89 507.00 24.00 re B
+Q
+BT
+/F2 7.40 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 562.89 Tm
+(core/BioSecDhcpEngine.*) Tj
+ET
+BT
+/F1 7.40 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 230.86 562.89 Tm
+(Pool, protocol actions, alerts, scenarios.) Tj
+ET
+q
+1.000 1.000 1.000 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 527.89 507.00 24.00 re B
+Q
+BT
+/F2 7.40 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 538.89 Tm
+(gui/) Tj
+ET
+BT
+/F1 7.40 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 230.86 538.89 Tm
+(Qt dashboard, stylesheet, user controls.) Tj
+ET
+q
+0.965 0.976 0.985 rg
+0.820 0.870 0.910 RG
+0.35 w
+44.00 503.89 507.00 24.00 re B
+Q
+BT
+/F2 7.40 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 49.00 514.89 Tm
+(tests/CoreScenarios.cpp) Tj
+ET
+BT
+/F1 7.40 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 230.86 514.89 Tm
+(Integration checks for engine behavior.) Tj
+ET
+BT
+/F2 13.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 496.89 Tm
+(Build and run) Tj
+ET
+BT
+/F1 8.80 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 473.89 Tm
+(On this Windows installation, double-click Run-BioSec-LAN.bat. It adds the Qt and matching MinGW runtime folders) Tj
+ET
+BT
+/F1 8.80 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 461.89 Tm
+(before launching the application.) Tj
+ET
+q
+0.940 0.960 0.980 rg
+0.820 0.870 0.910 RG
+0.70 w
+49.00 401.89 m
+546.00 401.89 l
+548.76 401.89 551.00 404.13 551.00 406.89 c
+551.00 440.89 l
+551.00 443.65 548.76 445.89 546.00 445.89 c
+49.00 445.89 l
+46.24 445.89 44.00 443.65 44.00 440.89 c
+44.00 406.89 l
+44.00 404.13 46.24 401.89 49.00 401.89 c
+B
+Q
+BT
+/F2 7.60 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 54.00 427.89 Tm
+(Qt6_DIR = E:/Qt/6.12.1/mingw_64/lib/cmake/Qt6) Tj
+ET
+BT
+/F1 7.60 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 54.00 412.89 Tm
+(Compiler = E:/Qt/Tools/mingw1510_64/bin/g++.exe) Tj
+ET
+BT
+/F2 13.00 Tf
+0.040 0.070 0.130 rg
+1 0 0 1 44.00 392.89 Tm
+(Advantages and limitations) Tj
+ET
+q
+0.972 0.982 0.990 rg
+0.820 0.870 0.910 RG
+0.80 w
+49.00 292.89 m
+284.00 292.89 l
+286.76 292.89 289.00 295.13 289.00 297.89 c
+289.00 364.89 l
+289.00 367.65 286.76 369.89 284.00 369.89 c
+49.00 369.89 l
+46.24 369.89 44.00 367.65 44.00 364.89 c
+44.00 297.89 l
+44.00 295.13 46.24 292.89 49.00 292.89 c
+B
+Q
+q
+0.040 0.490 0.450 rg
+44.00 292.89 3.00 77.00 re f
+Q
+BT
+/F2 9.20 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 56.00 350.89 Tm
+(ADVANTAGES) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 335.89 Tm
+(Offline, repeatable, safe to demonstrate, pure STL) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 56.00 324.89 Tm
+(core, visible state, seven built-in cases.) Tj
+ET
+q
+0.972 0.982 0.990 rg
+0.820 0.870 0.910 RG
+0.80 w
+311.00 292.89 m
+546.00 292.89 l
+548.76 292.89 551.00 295.13 551.00 297.89 c
+551.00 364.89 l
+551.00 367.65 548.76 369.89 546.00 369.89 c
+311.00 369.89 l
+308.24 369.89 306.00 367.65 306.00 364.89 c
+306.00 297.89 l
+306.00 295.13 308.24 292.89 311.00 292.89 c
+B
+Q
+q
+0.770 0.480 0.090 rg
+306.00 292.89 3.00 77.00 re f
+Q
+BT
+/F2 9.20 Tf
+0.770 0.480 0.090 rg
+1 0 0 1 318.00 350.89 Tm
+(LIMITATIONS) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 318.00 335.89 Tm
+(No wire-format DHCP or live capture; static trust;) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 318.00 324.89 Tm
+(simplified leases; heuristic learning; incomplete) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 318.00 313.89 Tm
+(options, relays, and timers.) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 282.89 Tm
+(Conclusion: BioSec-LAN is an educational model of DHCP allocation and layered defense. Its results describe the simulator) Tj
+ET
+BT
+/F1 8.20 Tf
+0.090 0.140 0.210 rg
+1 0 0 1 44.00 272.39 Tm
+(only and do not establish production security effectiveness.) Tj
+ET
+BT
+/F2 9.00 Tf
+0.040 0.490 0.450 rg
+1 0 0 1 44.00 251.89 Tm
+(REFERENCES) Tj
+ET
+BT
+/F1 7.70 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 44.00 235.89 Tm
+([1] R. Droms, Dynamic Host Configuration Protocol, RFC 2131, IETF, March 1997. https://www.rfc-editor.org/rfc/rfc2131) Tj
+ET
+BT
+/F1 7.70 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 44.00 207.89 Tm
+([2] BioSec-LAN source and CTest scenarios, version 1.0, December 2026.) Tj
+ET
+q
+0.820 0.870 0.910 RG
+0.70 w
+42.00 32.00 m 553.28 32.00 l S
+Q
+BT
+/F1 7.30 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 42.00 18.00 Tm
+(PROGRAMMING FOR CS | DHCP IMMUNE SYSTEM | TECHNICAL REPORT) Tj
+ET
+BT
+/F1 7.30 Tf
+0.340 0.420 0.520 rg
+1 0 0 1 534.66 18.00 Tm
+(9 / 9) Tj
+ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 21 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Type /Pages /Count 9 /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R] >>
+endobj
+22 0 obj
+<< /Type /Catalog /Pages 21 0 R >>
+endobj
+23 0 obj
+<< /Title (BioSec-LAN Technical Project Report) /Author (Programming for CS Project) /Subject (Offline DHCP immune system simulation) >>
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000036 00000 n 
+0000000133 00000 n 
+0000000235 00000 n 
+0000002424 00000 n 
+0000002567 00000 n 
+0000008490 00000 n 
+0000008633 00000 n 
+0000015565 00000 n 
+0000015708 00000 n 
+0000024374 00000 n 
+0000024518 00000 n 
+0000030360 00000 n 
+0000030505 00000 n 
+0000037710 00000 n 
+0000037855 00000 n 
+0000045784 00000 n 
+0000045929 00000 n 
+0000053478 00000 n 
+0000053623 00000 n 
+0000060181 00000 n 
+0000060326 00000 n 
+0000060438 00000 n 
+0000060489 00000 n 
+trailer
+<< /Size 24 /Root 22 0 R /Info 23 0 R >>
+startxref
+60642
+%%EOF
