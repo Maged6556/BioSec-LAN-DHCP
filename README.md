@@ -16,7 +16,7 @@ For a manual Windows build, set `Qt6_DIR` to the directory containing `Qt6Config
 
 ### Ready-to-run Windows download
 
-Download the latest **BioSec-LAN for Windows** package from the repository's **Releases** page. Extract `BioSec-LAN-Windows.zip` and double-click `Run-BioSec-LAN.bat`. The package includes the Qt runtime files, so users do not need to install Qt, CMake, or a C++ compiler. Building from source still requires the tools listed above.
+Download the latest **BioSec-LAN for Windows** package from the repository's **Releases** page, or download the repository ZIP. Extract the archive and double-click `Run-BioSec-LAN.bat`. The repository ZIP includes a runnable Windows x64 build under `dist/windows`; the release ZIP contains the same app as a compact package. Both include the Qt runtime, so users do not need to install Qt, CMake, or a C++ compiler. Building from source still requires the tools listed above.
 
 ## Technical report
 
