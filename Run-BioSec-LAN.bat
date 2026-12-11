@@ -3,10 +3,6 @@ setlocal
 set "APP=%~dp0BioSec-LAN.exe"
 
 if not exist "%APP%" (
-  set "APP=%~dp0dist\windows\BioSec-LAN.exe"
-)
-
-if not exist "%APP%" (
   set "APP=%~dp0build-mingw\BioSec-LAN.exe"
 )
 
