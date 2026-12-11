@@ -10,12 +10,18 @@ add_library(biosec_core
 target_include_directories(biosec_core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/core)
 if(MSVC)
   target_compile_options(biosec_core PRIVATE /W4 /permissive-)
+elseif(MINGW)
+  target_compile_options(biosec_core PRIVATE -Wall -Wextra -Wpedantic)
+  target_link_options(biosec_core PRIVATE -static-libgcc -static-libstdc++ -Wl,-Bstatic -lpthread -Wl,-Bdynamic)
 else()
   target_compile_options(biosec_core PRIVATE -Wall -Wextra -Wpedantic)
 endif()
 add_executable(BioSec-LAN gui/main.cpp gui/MainWindow.cpp gui/MainWindow.hpp)
 target_link_libraries(BioSec-LAN PRIVATE biosec_core Qt6::Widgets)
 target_include_directories(BioSec-LAN PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/gui)
+if(MINGW)
+  target_link_options(BioSec-LAN PRIVATE -static-libgcc -static-libstdc++ -Wl,-Bstatic -lpthread -Wl,-Bdynamic)
+endif()
 
 # Ship the Qt libraries and platform plugins beside the executable so the
 # built application can run on Windows machines without a Qt installation.
