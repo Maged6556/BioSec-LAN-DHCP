@@ -6,7 +6,6 @@ on:
   workflow_dispatch:
 
 permissions:
-
   contents: write
 
 jobs:
@@ -32,17 +31,83 @@ jobs:
         shell: pwsh
         run: |
           $package = Join-Path $env:RUNNER_TEMP 'BioSec-LAN-Windows'
+          $stage = Join-Path $env:RUNNER_TEMP 'BioSec-LAN-SFX'
           $release = Join-Path $env:GITHUB_WORKSPACE 'build/Release'
-          New-Item -ItemType Directory -Path $package | Out-Null
+          New-Item -ItemType Directory -Path $package, $stage | Out-Null
           Copy-Item -Path (Join-Path $release '*') -Destination $package -Recurse
-          Copy-Item -LiteralPath 'Run-BioSec-LAN.bat' -Destination $package
-          Compress-Archive -Path (Join-Path $package '*') -DestinationPath (Join-Path $env:RUNNER_TEMP 'BioSec-LAN-Windows.zip')
+          $payload = Join-Path $stage 'BioSec-LAN-Windows.zip'
+          Compress-Archive -Path (Join-Path $package '*') -DestinationPath $payload -CompressionLevel Optimal
 
-      - name: Upload ready-to-run package
+          $launcher = @'
+          $ErrorActionPreference = 'Stop'
+          $runDir = Join-Path $env:TEMP ('BioSec-LAN-' + [guid]::NewGuid().ToString('N'))
+          try {
+              Expand-Archive -LiteralPath (Join-Path $PSScriptRoot 'BioSec-LAN-Windows.zip') -DestinationPath $runDir -Force
+              $app = Join-Path $runDir 'BioSec-LAN.exe'
+              if (-not (Test-Path -LiteralPath $app)) { throw 'The app executable was not found in the embedded package.' }
+              Start-Process -FilePath $app -WorkingDirectory $runDir -Wait
+          } catch {
+              Add-Type -AssemblyName System.Windows.Forms
+              [System.Windows.Forms.MessageBox]::Show($_.Exception.Message, 'BioSec-LAN') | Out-Null
+          } finally {
+              if (Test-Path -LiteralPath $runDir) { Remove-Item -LiteralPath $runDir -Recurse -Force }
+          }
+          '@
+          Set-Content -LiteralPath (Join-Path $stage 'launch.ps1') -Value $launcher -Encoding ASCII
+
+          $portableExe = Join-Path $env:RUNNER_TEMP 'BioSec-LAN-Portable.exe'
+          $sed = @'
+          [Version]
+          Class=IEXPRESS
+          SEDVersion=3
+          [Options]
+          PackagePurpose=InstallApp
+          ShowInstallProgramWindow=0
+          HideExtractAnimation=0
+          UseLongFileName=1
+          InsideCompressed=0
+          CAB_FixedSize=0
+          CAB_ResvCodeSigning=0
+          RebootMode=N
+          InstallPrompt=%InstallPrompt%
+          DisplayLicense=%DisplayLicense%
+          FinishMessage=%FinishMessage%
+          TargetName=%TargetName%
+          FriendlyName=%FriendlyName%
+          AppLaunched=%AppLaunched%
+          PostInstallCmd=%PostInstallCmd%
+          AdminQuietInstCmd=%AdminQuietInstCmd%
+          UserQuietInstCmd=%UserQuietInstCmd%
+          SourceFiles=SourceFiles
+          [Strings]
+          InstallPrompt=
+          DisplayLicense=
+          FinishMessage=
+          TargetName=%PORTABLE_EXE%
+          FriendlyName=BioSec-LAN Portable
+          AppLaunched=powershell.exe -NoLogo -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File launch.ps1
+          PostInstallCmd=<None>
+          AdminQuietInstCmd=
+          UserQuietInstCmd=
+          FILE0="BioSec-LAN-Windows.zip"
+          FILE1="launch.ps1"
+          [SourceFiles]
+          SourceFiles0=%SOURCE_DIR%\
+          [SourceFiles0]
+          %FILE0%=
+          %FILE1%=
+          '@
+          $sed = $sed.Replace('%PORTABLE_EXE%', $portableExe).Replace('%SOURCE_DIR%', $stage)
+          $sedPath = Join-Path $stage 'BioSec-LAN.sed'
+          Set-Content -LiteralPath $sedPath -Value $sed -Encoding ASCII
+          & "$env:WINDIR\System32\iexpress.exe" /N $sedPath
+          if (-not (Test-Path -LiteralPath $portableExe)) { throw 'IExpress failed to create BioSec-LAN-Portable.exe.' }
+
+      - name: Upload single-file Windows app
         uses: actions/upload-artifact@v4
         with:
-          name: BioSec-LAN-Windows
-          path: ${{ runner.temp }}/BioSec-LAN-Windows/
+          name: BioSec-LAN-Portable
+          path: ${{ runner.temp }}/BioSec-LAN-Portable.exe
           if-no-files-found: error
           retention-days: 30
 
@@ -53,7 +118,7 @@ jobs:
           tag_name: windows-build-${{ github.run_number }}
           target_commitish: ${{ github.sha }}
           name: BioSec-LAN for Windows (build ${{ github.run_number }})
-          body: Ready-to-run Windows x64 package. Download and extract `BioSec-LAN-Windows.zip`, then run `Run-BioSec-LAN.bat`.
-          files: ${{ runner.temp }}/BioSec-LAN-Windows.zip
+          body: Single-file self-extracting Windows x64 app. Download and run `BioSec-LAN-Portable.exe`.
+          files: ${{ runner.temp }}/BioSec-LAN-Portable.exe
           make_latest: true
           prerelease: false

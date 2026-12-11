@@ -16,7 +16,7 @@ For a manual Windows build, set `Qt6_DIR` to the directory containing `Qt6Config
 
 ### Ready-to-run Windows download
 
-Download the latest **BioSec-LAN for Windows** package from the repository's **Releases** page, or download the repository ZIP. Extract the archive and run `BioSec-LAN.exe` directly from the project folder, or double-click `Run-BioSec-LAN.bat`. The repository ZIP includes the executable and its Qt runtime files in the project folder, so users do not need to install Qt, CMake, or a C++ compiler. Building from source still requires the tools listed above.
+Download the single-file `BioSec-LAN-Portable.exe` from the repository's **Releases** page, or download the repository ZIP and run that file from its root. It extracts the Qt runtime to a temporary folder and starts the app; no separate DLLs, Qt installation, CMake, or C++ compiler are needed. Building from source still requires the tools listed above.
 
 ## Technical report
 

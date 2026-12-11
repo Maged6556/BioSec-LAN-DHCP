@@ -1,14 +1,10 @@
 @echo off
 setlocal
-set "APP=%~dp0BioSec-LAN.exe"
+set "APP=%~dp0BioSec-LAN-Portable.exe"
 
 if not exist "%APP%" (
-  set "APP=%~dp0build-mingw\BioSec-LAN.exe"
-)
-
-if not exist "%APP%" (
-  echo BioSec-LAN.exe was not found beside this launcher.
-  echo Download the repository ZIP or the Windows release and extract it completely.
+  echo BioSec-LAN-Portable.exe was not found beside this launcher.
+  echo Download it from the repository's Releases page.
   pause
   exit /b 1
 )
