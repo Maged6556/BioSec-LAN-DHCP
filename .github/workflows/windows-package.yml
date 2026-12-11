@@ -39,21 +39,23 @@ jobs:
           New-Item -ItemType Directory -Path $package, $stage | Out-Null
           Copy-Item -Path (Join-Path $release '*') -Destination $package -Recurse
 
-          # Create 7z SFX archive
-          $sfxModule = "C:\Program Files\7-Zip\7zS.sfx"
-          $config = @"
-;!@Install@!UTF-8!
-Title="BioSec-LAN Portable"
-BeginPrompt="Extract and run BioSec-LAN?"
-RunProgram="powershell.exe -NoLogo -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -Command \"& { Expand-Archive -Path '%%T\BioSec-LAN-Windows.zip' -DestinationPath '$env:TEMP\BioSec-LAN-$([guid]::NewGuid().ToString('N'))' -Force; Start-Process -FilePath '$env:TEMP\BioSec-LAN-$([guid]::NewGuid().ToString('N'))\BioSec-LAN.exe' -WorkingDirectory '$env:TEMP\BioSec-LAN-$([guid]::NewGuid().ToString('N'))' -Wait; Remove-Item -Recurse -Force '$env:TEMP\BioSec-LAN-$([guid]::NewGuid().ToString('N'))' }\""
-;!@InstallEnd@!
-"@
+          # Create 7z SFX config file
           $configPath = Join-Path $stage 'config.txt'
-          Set-Content -LiteralPath $configPath -Value $config -Encoding UTF8
+          $configLines = @(
+            ';!@Install@!UTF-8!'
+            'Title="BioSec-LAN Portable"'
+            'BeginPrompt="Extract and run BioSec-LAN?"'
+            'RunProgram="powershell.exe -NoLogo -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -Command & { Expand-Archive -Path `%%T\BioSec-LAN-Windows.7z` -DestinationPath `$env:TEMP\BioSec-LAN-$([guid]::NewGuid().ToString(`N`)) -Force; Start-Process -FilePath `$env:TEMP\BioSec-LAN-$([guid]::NewGuid().ToString(`N`))\BioSec-LAN.exe -WorkingDirectory `$env:TEMP\BioSec-LAN-$([guid]::NewGuid().ToString(`N`)) -Wait; Remove-Item -Recurse -Force `$env:TEMP\BioSec-LAN-$([guid]::NewGuid().ToString(`N`)) }"'
+            ';!@InstallEnd@!'
+          )
+          Set-Content -LiteralPath $configPath -Value ($configLines -join "`n") -Encoding UTF8
 
+          # Create 7z payload
           $payload = Join-Path $stage 'BioSec-LAN-Windows.7z'
           & "C:\Program Files\7-Zip\7z.exe" a -t7z -mx=9 $payload (Join-Path $package '*')
 
+          # Combine SFX module + config + payload
+          $sfxModule = "C:\Program Files\7-Zip\7zS.sfx"
           $portableExe = Join-Path $env:RUNNER_TEMP 'BioSec-LAN-Portable.exe'
           cmd /c "copy /b `"$sfxModule`" + `"$configPath`" + `"$payload`" `"$portableExe`""
           if (-not (Test-Path -LiteralPath $portableExe)) { throw '7-Zip SFX failed to create BioSec-LAN-Portable.exe.' }
