@@ -11,7 +11,12 @@ cmake -S . -B build
 cmake --build build --config Release
 ```
 
-On Windows with the Qt MinGW kit installed, double-click `Run-BioSec-LAN.bat`. For a manual build, set `Qt6_DIR` to the directory containing `Qt6Config.cmake` (for example `E:/Qt/6.12.1/mingw_64/lib/cmake/Qt6`) and use the matching MinGW compiler. CMake runs `windeployqt` after building and places the Qt libraries, platform plugin, and compiler runtime next to `BioSec-LAN.exe`. To distribute the application, zip and share the **entire output folder**, not the EXE by itself. Run `build/BioSec-LAN` (or `build/Release/BioSec-LAN.exe` with a multi-configuration generator). No network adapter, internet connection, privileged access, or packet-capture library is used.
+For a manual Windows build, set `Qt6_DIR` to the directory containing `Qt6Config.cmake` (for example `E:/Qt/6.12.1/mingw_64/lib/cmake/Qt6`) and use the matching compiler. CMake runs `windeployqt` after building and places the Qt libraries and platform plugin next to `BioSec-LAN.exe`. Run `build/BioSec-LAN` (or `build/Release/BioSec-LAN.exe` with a multi-configuration generator). No network adapter, internet connection, privileged access, or packet-capture library is used.
+
+
+### Ready-to-run Windows download
+
+The source ZIP from GitHub does not contain a built executable. After the **Windows package** workflow finishes, open the repository's **Actions** tab, select the latest successful run, and download the `BioSec-LAN-Windows` artifact. Extract the ZIP and double-click `Run-BioSec-LAN.bat`. The package includes the Qt runtime files, so users do not need to install Qt, CMake, or a C++ compiler. GitHub keeps workflow artifacts for 30 days; building from source still requires the tools listed above.
 
 ## Technical report
 

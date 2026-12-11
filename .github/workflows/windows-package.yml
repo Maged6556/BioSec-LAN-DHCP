@@ -1,0 +1,46 @@
+name: Windows package
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Install Qt
+        uses: jurplel/install-qt-action@v4
+        with:
+          version: '6.8.3'
+          arch: win64_msvc2022_64
+
+      - name: Configure
+        run: cmake -S . -B build -A x64 -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        run: cmake --build build --config Release --parallel
+
+      - name: Assemble portable package
+        shell: pwsh
+        run: |
+          $package = Join-Path $env:RUNNER_TEMP 'BioSec-LAN-Windows'
+          $release = Join-Path $env:GITHUB_WORKSPACE 'build/Release'
+          New-Item -ItemType Directory -Path $package | Out-Null
+          Copy-Item -Path (Join-Path $release '*') -Destination $package -Recurse
+          Copy-Item -LiteralPath 'Run-BioSec-LAN.bat' -Destination $package
+          Compress-Archive -Path (Join-Path $package '*') -DestinationPath (Join-Path $env:RUNNER_TEMP 'BioSec-LAN-Windows.zip')
+
+      - name: Upload ready-to-run package
+        uses: actions/upload-artifact@v4
+        with:
+          name: BioSec-LAN-Windows
+          path: ${{ runner.temp }}/BioSec-LAN-Windows.zip
+          if-no-files-found: error
+          retention-days: 30
