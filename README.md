@@ -16,7 +16,7 @@ For a manual Windows build, set `Qt6_DIR` to the directory containing `Qt6Config
 
 ### Ready-to-run Windows download
 
-The source ZIP from GitHub does not contain a built executable. After the **Windows package** workflow finishes, open the repository's **Actions** tab, select the latest successful run, and download the `BioSec-LAN-Windows` artifact. Extract the ZIP and double-click `Run-BioSec-LAN.bat`. The package includes the Qt runtime files, so users do not need to install Qt, CMake, or a C++ compiler. GitHub keeps workflow artifacts for 30 days; building from source still requires the tools listed above.
+Download the latest **BioSec-LAN for Windows** package from the repository's **Releases** page. Extract `BioSec-LAN-Windows.zip` and double-click `Run-BioSec-LAN.bat`. The package includes the Qt runtime files, so users do not need to install Qt, CMake, or a C++ compiler. Building from source still requires the tools listed above.
 
 ## Technical report
 
